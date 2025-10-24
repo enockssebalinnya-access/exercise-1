@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Example</title>
+    <style>
+    
+        p {
+            color: blue;
+        }
+
+    
+        #main-heading {
+            font-size: 28px;
+            text-align: center;
+        }
+
+        
+        .highlight {
+            background-color: yellow;
+        }
+
+        
+        div p {
+            font-style: italic;
+        }
+
+        
+        ul > li {
+            list-style-type: square;
+        }
+
+        
+        [data-info="important"] {
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="main-heading">Exploring CSS Selectors</h1>
+
+    <p>This is a standard paragraph styled with an <span>element selector</span>.</p>
+
+    <div class="container">
+        <p class="highlight">This paragraph is inside a div and is also highlighted using a <span>class selector</span>.</p>
+        <span data-info="important">This span has an attribute selector applied.</span>
+    </div>
+
+    <ul>
+        <li>List item 1 (direct child of ul)</li>
+        <li>List item 2
+            <p>This is a paragraph inside a list item, not a direct child of ul.</p>
+        </li>
+        <li>List item 3</li>
+    </ul>
+
+    <p data-info="not-important">This paragraph has a different attribute value.</p>
+</body>
+</html>
